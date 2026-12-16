@@ -1,6 +1,6 @@
 <div align="center">
  
-### AI Infrastructure Engineer · LLM Inference & Kubernetes Systems
+### AI LLM Engineer — Model Fine-Tuning, Distributed Training, Inference Optimization & Serving
 
 Building production LLM serving platforms, custom Kubernetes Operators, and SLO-driven GPU infrastructure 
 ##### from cloud orchestration down to inference kernels.
