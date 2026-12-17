@@ -34,7 +34,7 @@ Model Training & Fine-Tuning | Distributed Training | Quantization | GPU Perform
 
 <br/>
 
-**Featured Work:** End-to-End Distributed LLM Engineering Platform
+**Featured Work:** End-to-End Distributed LLM Engineering
 
 **Open-Source Contributor:** [vLLM](https://github.com/vllm-project/vllm) · [Kubernetes Autoscaler](https://github.com/kubernetes/autoscaler)
 
