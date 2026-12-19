@@ -1,6 +1,6 @@
 <div align="center">
 
-### Model Training & Optimization Engineer
+### LLM Inference serving & Fine-Tuning Engineer
 
 #### LLM Fine-Tuning · Distributed Training · Model Optimization · High-Performance Inference
 
