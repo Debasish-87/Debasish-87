@@ -1,6 +1,6 @@
 <div align="center">
 
-### Model Training & Optimization Specialist
+### Model Training & Optimization Engineer
 
 #### LLM Fine-Tuning · Distributed Training · Model Optimization · High-Performance Inference
 
