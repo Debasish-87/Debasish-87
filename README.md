@@ -28,8 +28,6 @@ Training, fine-tuning, and optimizing Large Language Models for better quality, 
 
 <br/>
 
-**Core Focus**
-
 Model Training & Fine-Tuning | Distributed Training | Quantization | GPU Performance Optimization | Inference Engineering
 
 <br/>
